@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-[#F9FAFB] text-[#111827] antialiased;
+}
+
+.glass-card {
+  @apply backdrop-blur-lg bg-white/60 border border-white/30 shadow-lg rounded-glass;
+}
+
+.immersive-high-contrast {
+  @apply bg-black text-white;
+}
